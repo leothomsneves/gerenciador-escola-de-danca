@@ -1,0 +1,33 @@
+# Segredos (o exemplo fica liberado)
+.env
+.env.*
+!.env.example
+
+# Dependências
+node_modules/
+
+# Sistema operacional
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# Editor
+.vscode/
+.idea/
+*.swp
+*~
+
+# Logs, temporários e cache
+*.log
+*.tmp
+.cache/
+.sass-cache/
+
+# CSS intermediário do build (o style.css final entra no Git)
+css/style.comp.css
+css/style.prefix.css
+css/*.css.map
+
+# Dados reais da escola e backups
+dados-reais/
+backups/
